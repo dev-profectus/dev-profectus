@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/domains.svg" alt="Core technical domains" width="100%" />
+  <img src="./assets/focus.svg" alt="Core focus areas" width="100%" />
 </p>
 
 ---
