@@ -57,10 +57,10 @@
   <!-- Minimal top chrome -->
   <path d="M 2 13 Q 2 2 13 2 L 887 2 Q 898 2 898 13 L 898 34 L 2 34 Z" fill="#0d1526" fill-opacity="0.92"/>
   <line x1="2" y1="34" x2="898" y2="34" stroke="#1e293b" stroke-width="1"/>
-  <circle cx="18" cy="18" r="5" fill="#ef4444" fill-opacity="0.85"/>
-  <circle cx="34" cy="18" r="5" fill="#f59e0b" fill-opacity="0.85"/>
-  <circle cx="50" cy="18" r="5" fill="#22c55e" fill-opacity="0.85"/>
-  <text x="72" y="22" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">dev-profectus://security-profile</text>
+  <text x="18" y="22" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">dev-profectus://security-profile</text>
+  <circle cx="850" cy="18" r="4.8" fill="#334155"/>
+  <circle cx="866" cy="18" r="4.8" fill="#334155"/>
+  <circle cx="882" cy="18" r="4.8" fill="#334155"/>
 
   <!-- Animated circuit traces on right (well clear of text) -->
   <path d="M 605 84 L 665 84 L 690 108 L 733 108" fill="none" stroke="#1e3a5f" stroke-width="1.5"/>
