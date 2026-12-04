@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/typing.svg" alt="Focus areas ticker" width="100%" />
+  <img src="./assets/terminal.svg" alt="Security audit terminal" width="100%" />
 </p>
 
 <p align="center">
