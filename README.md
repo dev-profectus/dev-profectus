@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/terminal.svg" alt="Security audit terminal" width="100%" />
+  <img src="./assets/console.svg" alt="Interactive zsh security terminal" width="100%" />
 </p>
 
 ---

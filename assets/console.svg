@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 326" width="100%" role="img" aria-label="Interactive zsh security terminal">
+  <defs>
+    <clipPath id="bodyClip">
+      <rect x="2" y="30" width="896" height="294" rx="11"/>
+    </clipPath>
+    <!-- Reusable crisp vector icons -->
+    <g id="ic-term">
+      <path d="M 0 1 L 4 4.5 L 0 8 M 5 8 L 9 8" fill="none" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="ic-folder-y">
+      <path d="M 0 2 Q 0 0.5 1.5 0.5 L 4.8 0.5 L 6.2 2 L 11.5 2 Q 13 2 13 3.5 L 13 9 Q 13 10.5 11.5 10.5 L 1.5 10.5 Q 0 10.5 0 9 Z" fill="#facc15"/>
+    </g>
+    <g id="ic-folder-b">
+      <path d="M 0 2 Q 0 0.5 1.5 0.5 L 4.5 0.5 L 5.8 2 L 10.5 2 Q 12 2 12 3.5 L 12 8.5 Q 12 10 10.5 10 L 1.5 10 Q 0 10 0 8.5 Z" fill="#38bdf8"/>
+    </g>
+    <g id="ic-branch">
+      <circle cx="2" cy="2" r="1.5" fill="none" stroke="#38bdf8" stroke-width="1.3"/>
+      <circle cx="2" cy="9" r="1.5" fill="none" stroke="#38bdf8" stroke-width="1.3"/>
+      <circle cx="8" cy="4.5" r="1.5" fill="none" stroke="#38bdf8" stroke-width="1.3"/>
+      <path d="M 2 3.5 L 2 7.5 M 2 7.5 C 2 5.5 8 6.5 8 6" fill="none" stroke="#38bdf8" stroke-width="1.3"/>
+    </g>
+    <g id="ic-check">
+      <path d="M 0 5 L 3.2 8.2 L 9.5 1.5" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="ic-clock">
+      <circle cx="5.5" cy="5.5" r="4.8" fill="none" stroke="#cbd5e1" stroke-width="1.2"/>
+      <path d="M 5.5 2.8 L 5.5 5.5 L 7.6 6.8" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <style>
+    .bar { font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 12px; font-weight: 600; fill: #94a3b8; }
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; }
+    .sm { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; }
+    .scr { animation: scrLoop 14s linear infinite; }
+    .c1 { animation: reveal1 14s linear infinite; }
+    .cur1 { animation: track1 14s linear infinite; }
+    .t1 { opacity: 0; animation: fT1 14s linear infinite; }
+    .t2 { opacity: 0; animation: fT2 14s linear infinite; }
+    .t3 { opacity: 0; animation: fT3 14s linear infinite; }
+    .t4 { opacity: 0; animation: fT4 14s linear infinite; }
+    .t5 { opacity: 0; animation: fT5 14s linear infinite; }
+    .t6 { opacity: 0; animation: fT6 14s linear infinite; }
+    .p2 { opacity: 0; animation: fP2 14s linear infinite; }
+    .c2 { animation: reveal2 14s linear infinite; }
+    .cur2 { opacity: 0; animation: track2 14s linear infinite; }
+    .out2 { opacity: 0; animation: fO2 14s linear infinite; }
+    .p3 { opacity: 0; animation: fP3 14s linear infinite; }
+    .blink { animation: curBlink 0.9s steps(1, end) infinite; }
+
+    @keyframes scrLoop { 0%, 92% { opacity: 1; } 96%, 98.5% { opacity: 0; } 100% { opacity: 1; } }
+    @keyframes reveal1 {
+      0% { transform: translateX(0px); opacity: 1; animation-timing-function: steps(20, end); }
+      15% { transform: translateX(150px); opacity: 1; }
+      16%, 99% { transform: translateX(150px); opacity: 0; }
+      100% { transform: translateX(0px); opacity: 1; }
+    }
+    @keyframes track1 {
+      0% { transform: translateX(0px); opacity: 1; animation-timing-function: steps(20, end); }
+      15% { transform: translateX(150px); opacity: 1; }
+      16%, 99% { transform: translateX(150px); opacity: 0; }
+      100% { transform: translateX(0px); opacity: 1; }
+    }
+    @keyframes fT1 { 0%, 17% { opacity: 0; } 18%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes fT2 { 0%, 20% { opacity: 0; } 21%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes fT3 { 0%, 23% { opacity: 0; } 24%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes fT4 { 0%, 26% { opacity: 0; } 27%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes fT5 { 0%, 29% { opacity: 0; } 30%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes fT6 { 0%, 32% { opacity: 0; } 33%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes fP2 { 0%, 37% { opacity: 0; } 38%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes reveal2 {
+      0%, 39% { transform: translateX(0px); opacity: 1; animation-timing-function: steps(23, end); }
+      54% { transform: translateX(172px); opacity: 1; }
+      55%, 100% { transform: translateX(172px); opacity: 0; }
+    }
+    @keyframes track2 {
+      0%, 38% { transform: translateX(0px); opacity: 0; }
+      39% { transform: translateX(0px); opacity: 1; animation-timing-function: steps(23, end); }
+      54% { transform: translateX(172px); opacity: 1; }
+      55%, 100% { transform: translateX(172px); opacity: 0; }
+    }
+    @keyframes fO2 { 0%, 56% { opacity: 0; } 57%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes fP3 { 0%, 60% { opacity: 0; } 61%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes curBlink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  </style>
+
+  <!-- Window frame matching banner & cards (#1e293b, rx=12) -->
+  <rect x="1" y="1" width="898" height="324" rx="12" fill="#0a0f18" stroke="#1e293b" stroke-width="1.2"/>
+
+  <!-- macOS Terminal chrome -->
+  <path d="M 2 13 Q 2 2 13 2 L 887 2 Q 898 2 898 13 L 898 30 L 2 30 Z" fill="#131b29"/>
+  <line x1="2" y1="30" x2="898" y2="30" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="18" cy="16" r="5" fill="#ef4444" fill-opacity="0.88"/>
+  <circle cx="34" cy="16" r="5" fill="#f59e0b" fill-opacity="0.88"/>
+  <circle cx="50" cy="16" r="5" fill="#22c55e" fill-opacity="0.88"/>
+  <text class="bar" x="450" y="20" text-anchor="middle">Terminal — zsh</text>
+
+  <!-- Terminal body (clipped strictly inside border) -->
+  <g class="scr" clip-path="url(#bodyClip)">
+
+    <!-- PROMPT 1 -->
+    <use href="#ic-term" x="18" y="43"/>
+    <text class="m" x="34" y="52" textLength="212"><tspan fill="#38bdf8" font-weight="600">dev-profectus</tspan><tspan fill="#94a3b8"> at </tspan><tspan fill="#22c55e" font-weight="600">sec-node</tspan><tspan fill="#94a3b8"> in </tspan></text>
+    <use href="#ic-folder-y" x="252" y="42"/>
+    <text class="m" x="270" y="52" fill="#facc15" font-weight="600" textLength="82">~/workspace</text>
+    <use href="#ic-branch" x="360" y="42"/>
+    <text class="m" x="375" y="52" fill="#38bdf8" font-weight="600">main</text>
+    <use href="#ic-check" x="774" y="42"/>
+    <use href="#ic-clock" x="798" y="41.5"/>
+    <text class="m" x="882" y="52" text-anchor="end" fill="#cbd5e1">13:37:01</text>
+
+    <!-- COMMAND 1 -->
+    <text class="m" x="18" y="72" fill="#f87171" font-weight="700">$</text>
+    <text class="m" x="34" y="72" fill="#f1f5f9" textLength="148">ls --tree --verified</text>
+    <rect class="c1" x="34" y="58" width="154" height="19" fill="#0a0f18"/>
+    <rect class="cur1" x="34" y="60" width="7.5" height="14" rx="1" fill="#94a3b8"/>
+
+    <!-- TREE OUTPUT (6 public repos with cyan connectors + folder icons) -->
+    <g class="t1">
+      <path d="M 24 82 L 24 102 M 24 92 L 46 92" fill="none" stroke="#38bdf8" stroke-width="1.3"/>
+      <use href="#ic-check" x="54" y="86.5"/>
+      <use href="#ic-folder-b" x="72" y="86.5"/>
+      <text class="m" x="92" y="96" fill="#4ade80" font-weight="600">bastion-os/</text>
+      <text class="sm" x="234" y="96" fill="#94a3b8">Tauri v2 · FastAPI · Ed25519 · Local AI</text>
+      <text class="sm" x="882" y="96" text-anchor="end" fill="#64748b">v1.0.0</text>
+    </g>
+
+    <g class="t2">
+      <path d="M 24 102 L 24 122 M 24 112 L 46 112" fill="none" stroke="#38bdf8" stroke-width="1.3"/>
+      <use href="#ic-check" x="54" y="106.5"/>
+      <use href="#ic-folder-b" x="72" y="106.5"/>
+      <text class="m" x="92" y="116" fill="#4ade80" font-weight="600">homelab/</text>
+      <text class="sm" x="234" y="116" fill="#94a3b8">17 containers · Ansible IaC · Caddy · Tailscale</text>
+      <text class="sm" x="882" y="116" text-anchor="end" fill="#64748b">v1.0.0</text>
+    </g>
+
+    <g class="t3">
+      <path d="M 24 122 L 24 142 M 24 132 L 46 132" fill="none" stroke="#38bdf8" stroke-width="1.3"/>
+      <use href="#ic-check" x="54" y="126.5"/>
+      <use href="#ic-folder-b" x="72" y="126.5"/>
+      <text class="m" x="92" y="136" fill="#4ade80" font-weight="600">homelab-cockpit/</text>
+      <text class="sm" x="234" y="136" fill="#94a3b8">Observability SPA · SMART · Restic · GPU WoL</text>
+      <text class="sm" x="882" y="136" text-anchor="end" fill="#64748b">v1.0.0</text>
+    </g>
+
+    <g class="t4">
+      <path d="M 24 142 L 24 162 M 24 152 L 46 152" fill="none" stroke="#38bdf8" stroke-width="1.3"/>
+      <use href="#ic-check" x="54" y="146.5"/>
+      <use href="#ic-folder-b" x="72" y="146.5"/>
+      <text class="m" x="92" y="156" fill="#4ade80" font-weight="600">compose-guard/</text>
+      <text class="sm" x="234" y="156" fill="#94a3b8">17 CIS/CWE rules · SARIF 2.1.0 · GitHub Action</text>
+      <text class="sm" x="882" y="156" text-anchor="end" fill="#64748b">v1.0.0</text>
+    </g>
+
+    <g class="t5">
+      <path d="M 24 162 L 24 182 M 24 172 L 46 172" fill="none" stroke="#38bdf8" stroke-width="1.3"/>
+      <use href="#ic-check" x="54" y="166.5"/>
+      <use href="#ic-folder-b" x="72" y="166.5"/>
+      <text class="m" x="92" y="176" fill="#4ade80" font-weight="600">log-sentinel/</text>
+      <text class="sm" x="234" y="176" fill="#94a3b8">Mini-SIEM · MITRE ATT&amp;CK · EU NIS2 · Ollama</text>
+      <text class="sm" x="882" y="176" text-anchor="end" fill="#64748b">v1.0.0</text>
+    </g>
+
+    <g class="t6">
+      <path d="M 24 182 L 24 192 L 46 192" fill="none" stroke="#38bdf8" stroke-width="1.3"/>
+      <use href="#ic-check" x="54" y="186.5"/>
+      <use href="#ic-folder-b" x="72" y="186.5"/>
+      <text class="m" x="92" y="196" fill="#4ade80" font-weight="600">btc-fee-light/</text>
+      <text class="sm" x="234" y="196" fill="#94a3b8">Read-Only Bitcoin Fee Monitor · Mempool · SegWit</text>
+      <text class="sm" x="882" y="196" text-anchor="end" fill="#38bdf8">v1.0.1</text>
+    </g>
+
+    <!-- PROMPT 2 + COMMAND 2 -->
+    <g class="p2">
+      <use href="#ic-term" x="18" y="213"/>
+      <text class="m" x="34" y="222" textLength="212"><tspan fill="#38bdf8" font-weight="600">dev-profectus</tspan><tspan fill="#94a3b8"> at </tspan><tspan fill="#22c55e" font-weight="600">sec-node</tspan><tspan fill="#94a3b8"> in </tspan></text>
+      <use href="#ic-folder-y" x="252" y="212"/>
+      <text class="m" x="270" y="222" fill="#facc15" font-weight="600" textLength="82">~/workspace</text>
+      <use href="#ic-branch" x="360" y="212"/>
+      <text class="m" x="375" y="222" fill="#38bdf8" font-weight="600">main</text>
+      <use href="#ic-check" x="774" y="212"/>
+      <use href="#ic-clock" x="798" y="211.5"/>
+      <text class="m" x="882" y="222" text-anchor="end" fill="#cbd5e1">13:37:04</text>
+
+      <text class="m" x="18" y="242" fill="#f87171" font-weight="700">$</text>
+      <text class="m" x="34" y="242" fill="#f1f5f9" textLength="170">git verify-commit --all</text>
+      <rect class="c2" x="34" y="228" width="176" height="19" fill="#0a0f18"/>
+      <rect class="cur2" x="34" y="230" width="7.5" height="14" rx="1" fill="#94a3b8"/>
+    </g>
+
+    <!-- VERIFICATION OUTPUT -->
+    <g class="out2">
+      <text class="m" x="18" y="263"><tspan fill="#38bdf8">[main · Ed25519]</tspan><tspan fill="#e2e8f0"> 6/6 repos signed &amp; verified · </tspan><tspan fill="#4ade80">0 WAN ports</tspan><tspan fill="#64748b"> · </tspan><tspan fill="#4ade80">100/100 CIS</tspan></text>
+    </g>
+
+    <!-- FINAL IDLE PROMPT 3 -->
+    <g class="p3">
+      <use href="#ic-term" x="18" y="280"/>
+      <text class="m" x="34" y="289" textLength="212"><tspan fill="#38bdf8" font-weight="600">dev-profectus</tspan><tspan fill="#94a3b8"> at </tspan><tspan fill="#22c55e" font-weight="600">sec-node</tspan><tspan fill="#94a3b8"> in </tspan></text>
+      <use href="#ic-folder-y" x="252" y="279"/>
+      <text class="m" x="270" y="289" fill="#facc15" font-weight="600" textLength="82">~/workspace</text>
+      <use href="#ic-branch" x="360" y="279"/>
+      <text class="m" x="375" y="289" fill="#38bdf8" font-weight="600">main</text>
+      <use href="#ic-check" x="774" y="279"/>
+      <use href="#ic-clock" x="798" y="278.5"/>
+      <text class="m" x="882" y="289" text-anchor="end" fill="#cbd5e1">13:37:07</text>
+
+      <text class="m" x="18" y="309" fill="#f87171" font-weight="700">$</text>
+      <rect class="blink" x="34" y="297" width="7.5" height="14" rx="1" fill="#94a3b8"/>
+    </g>
+
+  </g>
+</svg>
