@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="./assets/terminal.svg" alt="Security audit terminal" width="100%" />
+  <img src="./assets/focus.svg" alt="Core focus areas" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/focus.svg" alt="Core focus areas" width="100%" />
+  <img src="./assets/terminal.svg" alt="Security audit terminal" width="100%" />
 </p>
 
 ---
