@@ -68,12 +68,12 @@
   <path d="M 550 78 L 635 78 L 660 103 L 718 103" fill="none" stroke="#1e3a5f" stroke-width="1.5"/>
   <path class="flow1" d="M 550 78 L 635 78 L 660 103 L 718 103" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
 
-  <path d="M 575 156 L 650 156 L 676 132 L 718 132" fill="none" stroke="#134e4a" stroke-width="1.5"/>
-  <path class="flow2" d="M 575 156 L 650 156 L 676 132 L 718 132" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 615 156 L 662 156 L 676 132 L 718 132" fill="none" stroke="#134e4a" stroke-width="1.5"/>
+  <path class="flow2" d="M 615 156 L 662 156 L 676 132 L 718 132" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round"/>
 
   <path d="M 812 118 L 866 118" fill="none" stroke="#1e3a5f" stroke-width="1.5"/>
   <circle cx="550" cy="78" r="3" fill="#38bdf8"/>
-  <circle cx="575" cy="156" r="3" fill="#10b981"/>
+  <circle cx="615" cy="156" r="3" fill="#10b981"/>
   <circle cx="866" cy="118" r="3" fill="#38bdf8"/>
 
   <!-- Pulsing cyber shield node -->
@@ -86,7 +86,7 @@
   <!-- Main identity text -->
   <text x="42" y="76" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">$ whoami</text>
   <text x="42" y="128" fill="url(#titleGrad)" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.5">dev-profectus</text>
-  <rect class="blink" x="342" y="96" width="12" height="34" rx="2" fill="#38bdf8"/>
+  <rect class="blink" x="356" y="96" width="12" height="34" rx="2" fill="#38bdf8"/>
 
   <text x="42" y="160" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15.5">Software Engineering · Self-Hosted Infrastructure · DevSecOps &amp; Cybersecurity</text>
 
