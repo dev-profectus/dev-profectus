@@ -49,13 +49,13 @@
   </style>
 
   <!-- Card background -->
-  <rect x="1" y="1" width="898" height="218" rx="16" fill="url(#bg)" stroke="url(#borderGrad)" stroke-width="1.5"/>
-  <rect x="2" y="2" width="896" height="216" rx="15" fill="url(#grid)"/>
-  <rect x="2" y="2" width="896" height="216" rx="15" fill="url(#glowCyan)"/>
+  <rect x="1" y="1" width="898" height="218" rx="12" fill="url(#bg)" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="2" y="2" width="896" height="216" rx="11" fill="url(#grid)"/>
+  <rect x="2" y="2" width="896" height="216" rx="11" fill="url(#glowCyan)"/>
   <rect class="scan" x="2" y="34" width="896" height="2" fill="#38bdf8" opacity="0.2"/>
 
   <!-- Minimal top chrome -->
-  <path d="M 2 17 Q 2 2 17 2 L 883 2 Q 898 2 898 17 L 898 34 L 2 34 Z" fill="#0d1526" fill-opacity="0.92"/>
+  <path d="M 2 13 Q 2 2 13 2 L 887 2 Q 898 2 898 13 L 898 34 L 2 34 Z" fill="#0d1526" fill-opacity="0.92"/>
   <line x1="2" y1="34" x2="898" y2="34" stroke="#1e293b" stroke-width="1"/>
   <circle cx="18" cy="18" r="5" fill="#ef4444" fill-opacity="0.85"/>
   <circle cx="34" cy="18" r="5" fill="#f59e0b" fill-opacity="0.85"/>

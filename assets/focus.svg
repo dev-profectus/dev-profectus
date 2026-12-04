@@ -36,8 +36,8 @@
   </style>
 
   <!-- 1. Cybersecurity (Red) -->
-  <rect x="2" y="4" width="168" height="116" rx="14" fill="#0b0d17" stroke="#ef4444" stroke-opacity="0.45" stroke-width="1.2"/>
-  <rect x="3" y="5" width="166" height="114" rx="13" fill="url(#gSec)"/>
+  <rect x="2" y="4" width="168" height="116" rx="12" fill="#0b0d17" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="3" y="5" width="166" height="114" rx="11" fill="url(#gSec)"/>
   <rect x="58" y="4" width="56" height="2.5" rx="1.25" fill="#ef4444"/>
   <circle class="ring1" cx="86" cy="48" r="24" fill="none" stroke="#ef4444" stroke-width="1.5"/>
   <circle cx="86" cy="48" r="22" fill="#210d13" stroke="#ef4444" stroke-opacity="0.6" stroke-width="1.4"/>
@@ -46,8 +46,8 @@
   <text class="label" x="86" y="100" text-anchor="middle" fill="#fecaca">Cybersecurity</text>
 
   <!-- 2. Infrastructure (Emerald) -->
-  <rect x="184" y="4" width="168" height="116" rx="14" fill="#091118" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.2"/>
-  <rect x="185" y="5" width="166" height="114" rx="13" fill="url(#gInf)"/>
+  <rect x="184" y="4" width="168" height="116" rx="12" fill="#091118" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="185" y="5" width="166" height="114" rx="11" fill="url(#gInf)"/>
   <rect x="240" y="4" width="56" height="2.5" rx="1.25" fill="#10b981"/>
   <circle class="ring2" cx="268" cy="48" r="24" fill="none" stroke="#10b981" stroke-width="1.5"/>
   <circle cx="268" cy="48" r="22" fill="#09211d" stroke="#10b981" stroke-opacity="0.6" stroke-width="1.4"/>
@@ -60,8 +60,8 @@
   <text class="label" x="268" y="100" text-anchor="middle" fill="#a7f3d0">Infrastructure</text>
 
   <!-- 3. Full-Stack (Cyan) -->
-  <rect x="366" y="4" width="168" height="116" rx="14" fill="#09101d" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.2"/>
-  <rect x="367" y="5" width="166" height="114" rx="13" fill="url(#gDev)"/>
+  <rect x="366" y="4" width="168" height="116" rx="12" fill="#09101d" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="367" y="5" width="166" height="114" rx="11" fill="url(#gDev)"/>
   <rect x="422" y="4" width="56" height="2.5" rx="1.25" fill="#38bdf8"/>
   <circle class="ring3" cx="450" cy="48" r="24" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
   <circle cx="450" cy="48" r="22" fill="#0c2036" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.4"/>
@@ -69,8 +69,8 @@
   <text class="label" x="450" y="100" text-anchor="middle" fill="#bae6fd">Full-Stack</text>
 
   <!-- 4. AI (Violet) -->
-  <rect x="548" y="4" width="168" height="116" rx="14" fill="#0c0e1d" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1.2"/>
-  <rect x="549" y="5" width="166" height="114" rx="13" fill="url(#gAi)"/>
+  <rect x="548" y="4" width="168" height="116" rx="12" fill="#0c0e1d" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="549" y="5" width="166" height="114" rx="11" fill="url(#gAi)"/>
   <rect x="604" y="4" width="56" height="2.5" rx="1.25" fill="#a78bfa"/>
   <circle class="ring4" cx="632" cy="48" r="24" fill="none" stroke="#a78bfa" stroke-width="1.5"/>
   <circle cx="632" cy="48" r="22" fill="#181538" stroke="#a78bfa" stroke-opacity="0.6" stroke-width="1.4"/>
@@ -79,8 +79,8 @@
   <text class="label" x="632" y="100" text-anchor="middle" fill="#ddd6fe">AI</text>
 
   <!-- 5. Crypto (Bitcoin Orange) -->
-  <rect x="730" y="4" width="168" height="116" rx="14" fill="#120f0b" stroke="#f7931a" stroke-opacity="0.48" stroke-width="1.2"/>
-  <rect x="731" y="5" width="166" height="114" rx="13" fill="url(#gBtc)"/>
+  <rect x="730" y="4" width="168" height="116" rx="12" fill="#120f0b" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="731" y="5" width="166" height="114" rx="11" fill="url(#gBtc)"/>
   <rect x="786" y="4" width="56" height="2.5" rx="1.25" fill="#f7931a"/>
   <circle class="ring5" cx="814" cy="48" r="24" fill="none" stroke="#f7931a" stroke-width="1.5"/>
   <circle cx="814" cy="48" r="22" fill="#261808" stroke="#f7931a" stroke-opacity="0.65" stroke-width="1.4"/>
