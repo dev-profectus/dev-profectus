@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/focus.svg" alt="Core focus areas" width="100%" />
+  <img src="./assets/dock.svg" alt="Fedora GNOME-style focus dock" width="100%" />
 </p>
 
 <p align="center">

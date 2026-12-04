@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 108" width="100%" role="img" aria-label="Fedora GNOME-style focus dock">
+  <defs>
+    <linearGradient id="dockBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#151e2e"/>
+      <stop offset="100%" stop-color="#0e1522"/>
+    </linearGradient>
+    <linearGradient id="dSec" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#36131c"/>
+      <stop offset="100%" stop-color="#180a10"/>
+    </linearGradient>
+    <linearGradient id="dInf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d3128"/>
+      <stop offset="100%" stop-color="#081a16"/>
+    </linearGradient>
+    <linearGradient id="dDev" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2c47"/>
+      <stop offset="100%" stop-color="#091727"/>
+    </linearGradient>
+    <linearGradient id="dAi" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#251d4d"/>
+      <stop offset="100%" stop-color="#120f28"/>
+    </linearGradient>
+    <linearGradient id="dBtc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3a230a"/>
+      <stop offset="100%" stop-color="#1c1106"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .lbl { font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 11px; font-weight: 600; }
+    .dot { animation: activePulse 3.5s ease-in-out infinite; }
+    .d2 { animation-delay: 0.7s; }
+    .d3 { animation-delay: 1.4s; }
+    .d4 { animation-delay: 2.1s; }
+    .d5 { animation-delay: 2.8s; }
+    @keyframes activePulse {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <!-- Floating Fedora / GNOME Dash pill container -->
+  <rect x="104" y="6" width="692" height="96" rx="26" fill="url(#dockBg)" stroke="#1e293b" stroke-width="1.3"/>
+  <rect x="105.5" y="7.5" width="689" height="93" rx="24.5" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+
+  <!-- 1. Cybersecurity (Red) -->
+  <rect x="158" y="18" width="46" height="46" rx="13" fill="url(#dSec)" stroke="#ef4444" stroke-opacity="0.55" stroke-width="1.3"/>
+  <path d="M 181 29 L 191 33 L 191 41 C 191 47 187 51 181 53.5 C 175 51 171 47 171 41 L 171 33 Z" fill="none" stroke="#f87171" stroke-width="1.8"/>
+  <path d="M 177 41 L 180 44 L 186 38" fill="none" stroke="#fecaca" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="lbl" x="181" y="80" text-anchor="middle" fill="#fecaca">Cybersecurity</text>
+  <circle class="dot" cx="181" cy="91" r="2.2" fill="#ef4444"/>
+
+  <!-- 2. Infrastructure (Emerald) -->
+  <rect x="264" y="18" width="46" height="46" rx="13" fill="url(#dInf)" stroke="#10b981" stroke-opacity="0.55" stroke-width="1.3"/>
+  <rect x="276" y="31" width="22" height="8.5" rx="2" fill="none" stroke="#34d399" stroke-width="1.7"/>
+  <rect x="276" y="42.5" width="22" height="8.5" rx="2" fill="none" stroke="#34d399" stroke-width="1.7"/>
+  <circle cx="281" cy="35.25" r="1.4" fill="#6ee7b7"/>
+  <circle cx="281" cy="46.75" r="1.4" fill="#6ee7b7"/>
+  <line x1="289" y1="35.25" x2="294" y2="35.25" stroke="#34d399" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="289" y1="46.75" x2="294" y2="46.75" stroke="#34d399" stroke-width="1.4" stroke-linecap="round"/>
+  <text class="lbl" x="287" y="80" text-anchor="middle" fill="#a7f3d0">Infrastructure</text>
+  <circle class="dot d2" cx="287" cy="91" r="2.2" fill="#10b981"/>
+
+  <!-- 3. Full-Stack (Cyan) -->
+  <rect x="370" y="18" width="46" height="46" rx="13" fill="url(#dDev)" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.3"/>
+  <path d="M 386 35 L 380 41 L 386 47 M 400 35 L 406 41 L 400 47 M 395 32 L 391 50" fill="none" stroke="#7dd3fc" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="lbl" x="393" y="80" text-anchor="middle" fill="#bae6fd">Full-Stack</text>
+  <circle class="dot d3" cx="393" cy="91" r="2.2" fill="#38bdf8"/>
+
+  <!-- 4. AI (Violet) -->
+  <rect x="476" y="18" width="46" height="46" rx="13" fill="url(#dAi)" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.3"/>
+  <path d="M 497 30 C 497 37.5 501.5 42 509 42 C 501.5 42 497 46.5 497 54 C 497 46.5 492.5 42 485 42 C 492.5 42 497 37.5 497 30 Z" fill="#a78bfa" fill-opacity="0.24" stroke="#c4b5fd" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M 508 28 C 508 30.5 509.5 32 512 32 C 509.5 32 508 33.5 508 36 C 508 33.5 506.5 32 504 32 C 506.5 32 508 30.5 508 28 Z" fill="#ddd6fe"/>
+  <text class="lbl" x="499" y="80" text-anchor="middle" fill="#ddd6fe">AI</text>
+  <circle class="dot d4" cx="499" cy="91" r="2.2" fill="#a78bfa"/>
+
+  <!-- 5. Crypto (Bitcoin Orange) -->
+  <rect x="582" y="18" width="46" height="46" rx="13" fill="url(#dBtc)" stroke="#f7931a" stroke-opacity="0.6" stroke-width="1.3"/>
+  <path d="M 601 29 L 601 32.5 M 606 29 L 606 32.5 M 601 49.5 L 601 53 M 606 49.5 L 606 53 M 598 32.5 L 598 49.5 M 598 32.5 L 605.5 32.5 C 608.8 32.5 610.5 34.2 610.5 36.7 C 610.5 39.2 608.8 40.8 605.5 40.8 L 598 40.8 M 598 40.8 L 606.5 40.8 C 610 40.8 612 42.6 612 45.2 C 612 47.8 610 49.5 606.5 49.5 L 598 49.5" fill="none" stroke="#fbbf24" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="lbl" x="605" y="80" text-anchor="middle" fill="#fde68a">Crypto</text>
+  <circle class="dot d5" cx="605" cy="91" r="2.2" fill="#f7931a"/>
+
+  <!-- GNOME Dash vertical divider -->
+  <line x1="674" y1="24" x2="674" y2="84" stroke="#263348" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Iconic GNOME 3x3 Show Applications grid -->
+  <g fill="#cbd5e1">
+    <circle cx="722" cy="42" r="3.1"/>
+    <circle cx="734" cy="42" r="3.1"/>
+    <circle cx="746" cy="42" r="3.1"/>
+    <circle cx="722" cy="54" r="3.1"/>
+    <circle cx="734" cy="54" r="3.1"/>
+    <circle cx="746" cy="54" r="3.1"/>
+    <circle cx="722" cy="66" r="3.1"/>
+    <circle cx="734" cy="66" r="3.1"/>
+    <circle cx="746" cy="66" r="3.1"/>
+  </g>
+</svg>
