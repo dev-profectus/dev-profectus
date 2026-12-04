@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="./assets/dock.svg" alt="Fedora GNOME-style focus dock" width="100%" />
+  <img src="./assets/console.svg" alt="Interactive zsh security terminal" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/console.svg" alt="Interactive zsh security terminal" width="100%" />
+  <img src="./assets/taskbar.svg" alt="Fedora GNOME taskbar dock" width="100%" />
 </p>
 
 ---
