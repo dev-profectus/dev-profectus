@@ -38,7 +38,6 @@
   <!-- 1. Cybersecurity (Red) -->
   <rect x="2" y="4" width="168" height="116" rx="12" fill="#0b0d17" stroke="#1e293b" stroke-width="1.2"/>
   <rect x="3" y="5" width="166" height="114" rx="11" fill="url(#gSec)"/>
-  <rect x="58" y="4" width="56" height="2.5" rx="1.25" fill="#ef4444"/>
   <circle class="ring1" cx="86" cy="48" r="24" fill="none" stroke="#ef4444" stroke-width="1.5"/>
   <circle cx="86" cy="48" r="22" fill="#210d13" stroke="#ef4444" stroke-opacity="0.6" stroke-width="1.4"/>
   <path d="M 86 36 L 96 40 L 96 48 C 96 54 92 58 86 60.5 C 80 58 76 54 76 48 L 76 40 Z" fill="none" stroke="#f87171" stroke-width="1.8"/>
@@ -48,7 +47,6 @@
   <!-- 2. Infrastructure (Emerald) -->
   <rect x="184" y="4" width="168" height="116" rx="12" fill="#091118" stroke="#1e293b" stroke-width="1.2"/>
   <rect x="185" y="5" width="166" height="114" rx="11" fill="url(#gInf)"/>
-  <rect x="240" y="4" width="56" height="2.5" rx="1.25" fill="#10b981"/>
   <circle class="ring2" cx="268" cy="48" r="24" fill="none" stroke="#10b981" stroke-width="1.5"/>
   <circle cx="268" cy="48" r="22" fill="#09211d" stroke="#10b981" stroke-opacity="0.6" stroke-width="1.4"/>
   <rect x="257" y="38" width="22" height="8.5" rx="2" fill="none" stroke="#34d399" stroke-width="1.7"/>
@@ -62,7 +60,6 @@
   <!-- 3. Full-Stack (Cyan) -->
   <rect x="366" y="4" width="168" height="116" rx="12" fill="#09101d" stroke="#1e293b" stroke-width="1.2"/>
   <rect x="367" y="5" width="166" height="114" rx="11" fill="url(#gDev)"/>
-  <rect x="422" y="4" width="56" height="2.5" rx="1.25" fill="#38bdf8"/>
   <circle class="ring3" cx="450" cy="48" r="24" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
   <circle cx="450" cy="48" r="22" fill="#0c2036" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.4"/>
   <path d="M 443 42 L 437 48 L 443 54 M 457 42 L 463 48 L 457 54 M 452 39 L 448 57" fill="none" stroke="#7dd3fc" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
@@ -71,7 +68,6 @@
   <!-- 4. AI (Violet) -->
   <rect x="548" y="4" width="168" height="116" rx="12" fill="#0c0e1d" stroke="#1e293b" stroke-width="1.2"/>
   <rect x="549" y="5" width="166" height="114" rx="11" fill="url(#gAi)"/>
-  <rect x="604" y="4" width="56" height="2.5" rx="1.25" fill="#a78bfa"/>
   <circle class="ring4" cx="632" cy="48" r="24" fill="none" stroke="#a78bfa" stroke-width="1.5"/>
   <circle cx="632" cy="48" r="22" fill="#181538" stroke="#a78bfa" stroke-opacity="0.6" stroke-width="1.4"/>
   <path d="M 630 37 C 630 44.5 634.5 49 642 49 C 634.5 49 630 53.5 630 61 C 630 53.5 625.5 49 618 49 C 625.5 49 630 44.5 630 37 Z" fill="#a78bfa" fill-opacity="0.22" stroke="#c4b5fd" stroke-width="1.6" stroke-linejoin="round"/>
@@ -81,7 +77,6 @@
   <!-- 5. Crypto (Bitcoin Orange) -->
   <rect x="730" y="4" width="168" height="116" rx="12" fill="#120f0b" stroke="#1e293b" stroke-width="1.2"/>
   <rect x="731" y="5" width="166" height="114" rx="11" fill="url(#gBtc)"/>
-  <rect x="786" y="4" width="56" height="2.5" rx="1.25" fill="#f7931a"/>
   <circle class="ring5" cx="814" cy="48" r="24" fill="none" stroke="#f7931a" stroke-width="1.5"/>
   <circle cx="814" cy="48" r="22" fill="#261808" stroke="#f7931a" stroke-opacity="0.65" stroke-width="1.4"/>
   <path d="M 810 36 L 810 39.5 M 815 36 L 815 39.5 M 810 56.5 L 810 60 M 815 56.5 L 815 60 M 807 39.5 L 807 56.5 M 807 39.5 L 814.5 39.5 C 817.8 39.5 819.5 41.2 819.5 43.7 C 819.5 46.2 817.8 47.8 814.5 47.8 L 807 47.8 M 807 47.8 L 815.5 47.8 C 819 47.8 821 49.6 821 52.2 C 821 54.8 819 56.5 815.5 56.5 L 807 56.5" fill="none" stroke="#fbbf24" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
