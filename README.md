@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/pillars.svg" alt="Technical pillars" width="100%" />
+  <img src="./assets/domains.svg" alt="Core technical domains" width="100%" />
 </p>
 
 ---

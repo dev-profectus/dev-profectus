@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 164" width="100%" role="img" aria-label="Core technical domains">
+  <style>
+    .title { font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 13.5px; font-weight: 700; fill: #f8fafc; }
+    .item { font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 11.5px; fill: #94a3b8; }
+    .sub { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; fill: #64748b; }
+    .ring1 { animation: pulseRing 3.2s ease-out 0s infinite; transform-origin: 109px 46px; }
+    .ring2 { animation: pulseRing 3.2s ease-out 0.8s infinite; transform-origin: 336px 46px; }
+    .ring3 { animation: pulseRing 3.2s ease-out 1.6s infinite; transform-origin: 563px 46px; }
+    .ring4 { animation: pulseRing 3.2s ease-out 2.4s infinite; transform-origin: 790px 46px; }
+    @keyframes pulseRing {
+      0% { transform: scale(0.90); opacity: 0.65; }
+      100% { transform: scale(1.34); opacity: 0; }
+    }
+  </style>
+
+  <!-- Card 1: Security & DevSecOps -->
+  <rect x="2" y="4" width="214" height="156" rx="14" fill="#09101d" stroke="#1e293b" stroke-width="1.2"/>
+  <circle class="ring1" cx="109" cy="46" r="24" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <circle cx="109" cy="46" r="22" fill="#0c2036" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+  <path d="M 109 34 L 119 38 L 119 46 C 119 52 115 56 109 58.5 C 103 56 99 52 99 46 L 99 38 Z" fill="none" stroke="#38bdf8" stroke-width="1.8"/>
+  <path d="M 105 46 L 108 49 L 114 43" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="title" x="109" y="96" text-anchor="middle">Security &amp; DevSecOps</text>
+  <text class="item" x="109" y="118" text-anchor="middle">CIS · MITRE · EU NIS2</text>
+  <text class="sub" x="109" y="139" text-anchor="middle">Gitleaks · Bandit · Ed25519</text>
+
+  <!-- Card 2: Self-Hosted Infra -->
+  <rect x="229" y="4" width="214" height="156" rx="14" fill="#09101d" stroke="#1e293b" stroke-width="1.2"/>
+  <circle class="ring2" cx="336" cy="46" r="24" fill="none" stroke="#10b981" stroke-width="1.5"/>
+  <circle cx="336" cy="46" r="22" fill="#0a221f" stroke="#10b981" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="325" y="36" width="22" height="8" rx="2" fill="none" stroke="#10b981" stroke-width="1.7"/>
+  <rect x="325" y="48" width="22" height="8" rx="2" fill="none" stroke="#10b981" stroke-width="1.7"/>
+  <circle cx="330" cy="40" r="1.4" fill="#34d399"/>
+  <circle cx="330" cy="52" r="1.4" fill="#34d399"/>
+  <text class="title" x="336" y="96" text-anchor="middle">Self-Hosted Infra</text>
+  <text class="item" x="336" y="118" text-anchor="middle">Ubuntu · Docker · Ansible</text>
+  <text class="sub" x="336" y="139" text-anchor="middle">Caddy · Tailscale · Restic</text>
+
+  <!-- Card 3: Full-Stack & Native -->
+  <rect x="456" y="4" width="214" height="156" rx="14" fill="#09101d" stroke="#1e293b" stroke-width="1.2"/>
+  <circle class="ring3" cx="563" cy="46" r="24" fill="none" stroke="#a78bfa" stroke-width="1.5"/>
+  <circle cx="563" cy="46" r="22" fill="#171636" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.4"/>
+  <path d="M 556 40 L 550 46 L 556 52 M 570 40 L 576 46 L 570 52 M 565 37 L 561 55" fill="none" stroke="#c4b5fd" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="title" x="563" y="96" text-anchor="middle">Full-Stack &amp; Native</text>
+  <text class="item" x="563" y="118" text-anchor="middle">Python · Rust · TypeScript</text>
+  <text class="sub" x="563" y="139" text-anchor="middle">FastAPI · Tauri v2 · React 19</text>
+
+  <!-- Card 4: Local AI & Bitcoin -->
+  <rect x="683" y="4" width="215" height="156" rx="14" fill="#09101d" stroke="#1e293b" stroke-width="1.2"/>
+  <circle class="ring4" cx="790" cy="46" r="24" fill="none" stroke="#fbbf24" stroke-width="1.5"/>
+  <circle cx="790" cy="46" r="22" fill="#251a0b" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.4"/>
+  <path d="M 792 34 L 782 47 L 789 47 L 787 58 L 798 44 L 791 44 Z" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linejoin="round"/>
+  <text class="title" x="790" y="96" text-anchor="middle">Local AI &amp; Bitcoin</text>
+  <text class="item" x="790" y="118" text-anchor="middle">Ollama · JSON Guardrails</text>
+  <text class="sub" x="790" y="139" text-anchor="middle">Mempool · SegWit · Read-Only</text>
+</svg>
