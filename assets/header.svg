@@ -87,12 +87,12 @@
 
   <text x="42" y="144" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14.5">Software Engineering · Self-Hosted Infrastructure · DevSecOps &amp; Cybersecurity</text>
 
-  <!-- Two status pills: ZERO-TRUST + OPEN SOURCE -->
-  <rect x="42" y="166" width="124" height="28" rx="14" fill="#0d1f22" stroke="#10b981" stroke-opacity="0.50" stroke-width="1"/>
-  <circle class="pulse" cx="58" cy="180" r="4.5" fill="#22c55e"/>
-  <text x="72" y="184" fill="#a7f3d0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">ZERO-TRUST</text>
+  <!-- Two symmetric status pills: ZERO-TRUST (red) + OPEN SOURCE (cyan) -->
+  <rect x="42" y="166" width="114" height="28" rx="14" fill="#240f15" stroke="#ef4444" stroke-opacity="0.55" stroke-width="1"/>
+  <circle class="pulse" cx="58" cy="180" r="4.5" fill="#ef4444"/>
+  <text x="71" y="184" fill="#fecaca" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">ZERO-TRUST</text>
 
-  <rect x="178" y="166" width="132" height="28" rx="14" fill="#0c1b2e" stroke="#38bdf8" stroke-opacity="0.50" stroke-width="1"/>
-  <circle class="pulse" cx="194" cy="180" r="4.5" fill="#38bdf8"/>
-  <text x="208" y="184" fill="#bae6fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">OPEN SOURCE</text>
+  <rect x="168" y="166" width="122" height="28" rx="14" fill="#0c1b2e" stroke="#38bdf8" stroke-opacity="0.50" stroke-width="1"/>
+  <circle class="pulse" cx="184" cy="180" r="4.5" fill="#38bdf8"/>
+  <text x="197" y="184" fill="#bae6fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">OPEN SOURCE</text>
 </svg>
