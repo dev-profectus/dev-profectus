@@ -52,15 +52,15 @@
   <rect x="1" y="1" width="898" height="218" rx="12" fill="url(#bg)" stroke="#1e293b" stroke-width="1.2"/>
   <rect x="2" y="2" width="896" height="216" rx="11" fill="url(#grid)"/>
   <rect x="2" y="2" width="896" height="216" rx="11" fill="url(#glowCyan)"/>
-  <rect class="scan" x="2" y="34" width="896" height="2" fill="#38bdf8" opacity="0.2"/>
+  <rect class="scan" x="2" y="30" width="896" height="2" fill="#38bdf8" opacity="0.2"/>
 
-  <!-- Minimal top chrome -->
-  <path d="M 2 13 Q 2 2 13 2 L 887 2 Q 898 2 898 13 L 898 34 L 2 34 Z" fill="#0d1526" fill-opacity="0.92"/>
-  <line x1="2" y1="34" x2="898" y2="34" stroke="#1e293b" stroke-width="1"/>
-  <text x="18" y="22" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">dev-profectus://security-profile</text>
-  <circle cx="850" cy="18" r="4.8" fill="#334155"/>
-  <circle cx="866" cy="18" r="4.8" fill="#334155"/>
-  <circle cx="882" cy="18" r="4.8" fill="#334155"/>
+  <!-- Minimal top chrome (identical to Terminal bar) -->
+  <path d="M 2 13 Q 2 2 13 2 L 887 2 Q 898 2 898 13 L 898 30 L 2 30 Z" fill="#131b29"/>
+  <line x1="2" y1="30" x2="898" y2="30" stroke="#1e293b" stroke-width="1"/>
+  <text x="450" y="20" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600">Profile</text>
+  <circle cx="850" cy="16" r="4.8" fill="#334155"/>
+  <circle cx="866" cy="16" r="4.8" fill="#334155"/>
+  <circle cx="882" cy="16" r="4.8" fill="#334155"/>
 
   <!-- Animated circuit traces on right (well clear of text) -->
   <path d="M 605 84 L 665 84 L 690 108 L 733 108" fill="none" stroke="#1e3a5f" stroke-width="1.5"/>
