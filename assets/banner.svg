@@ -85,7 +85,7 @@
   <text x="42" y="108" fill="url(#titleGrad)" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="46" font-weight="800" letter-spacing="-0.5">dev-profectus</text>
   <rect class="blink" x="366" y="75" width="12" height="35" rx="2" fill="#38bdf8"/>
 
-  <text x="42" y="144" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14.5">Software Engineering · Self-Hosted Infrastructure · DevSecOps &amp; Cybersecurity</text>
+  <text x="42" y="144" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14.5">Software Engineering · Self-Hosted Infrastructure · Cybersecurity &amp; Local AI</text>
 
   <!-- Two symmetric status pills: ZERO-TRUST (red) + OPEN SOURCE (cyan) -->
   <rect x="42" y="166" width="108" height="28" rx="14" fill="#240f15" stroke="#ef4444" stroke-opacity="0.55" stroke-width="1"/>
