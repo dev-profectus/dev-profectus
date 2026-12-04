@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="dev-profectus — Software Engineering, Self-Hosted Infrastructure &amp; Cybersecurity" width="100%" />
+  <img src="./assets/header.svg?v=2" alt="dev-profectus — Software Engineering, Self-Hosted Infrastructure &amp; Cybersecurity" width="100%" />
 </p>
 
 <p align="center">

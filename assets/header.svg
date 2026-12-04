@@ -15,7 +15,7 @@
       <stop offset="50%" stop-color="#10b981" stop-opacity="0.45"/>
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.25"/>
     </linearGradient>
-    <radialGradient id="glowCyan" cx="82%" cy="50%" r="36%">
+    <radialGradient id="glowCyan" cx="84%" cy="52%" r="36%">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.20"/>
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
@@ -27,8 +27,8 @@
   <style>
     .blink { animation: blink 1.1s steps(1, end) infinite; }
     .pulse { animation: pulse 2.6s ease-in-out infinite; }
-    .ring1 { animation: ring 3.2s ease-out infinite; transform-origin: 765px 118px; }
-    .ring2 { animation: ring 3.2s ease-out 1.6s infinite; transform-origin: 765px 118px; }
+    .ring1 { animation: ring 3.2s ease-out infinite; transform-origin: 780px 124px; }
+    .ring2 { animation: ring 3.2s ease-out 1.6s infinite; transform-origin: 780px 124px; }
     .flow1 { stroke-dasharray: 18 180; animation: dash 3.6s linear infinite; }
     .flow2 { stroke-dasharray: 14 160; animation: dash 4.4s linear reverse infinite; }
     .scan { animation: scan 5.5s ease-in-out infinite; }
@@ -44,7 +44,7 @@
     }
     @keyframes scan {
       0%, 100% { transform: translateY(0px); opacity: 0.14; }
-      50% { transform: translateY(150px); opacity: 0.30; }
+      50% { transform: translateY(150px); opacity: 0.28; }
     }
   </style>
 
@@ -52,46 +52,43 @@
   <rect x="1" y="1" width="898" height="218" rx="16" fill="url(#bg)" stroke="url(#borderGrad)" stroke-width="1.5"/>
   <rect x="2" y="2" width="896" height="216" rx="15" fill="url(#grid)"/>
   <rect x="2" y="2" width="896" height="216" rx="15" fill="url(#glowCyan)"/>
-
-  <!-- Subtle animated scanline -->
   <rect class="scan" x="2" y="34" width="896" height="2" fill="#38bdf8" opacity="0.2"/>
 
-  <!-- Terminal top chrome -->
+  <!-- Minimal top chrome -->
   <path d="M 2 17 Q 2 2 17 2 L 883 2 Q 898 2 898 17 L 898 34 L 2 34 Z" fill="#0d1526" fill-opacity="0.92"/>
   <line x1="2" y1="34" x2="898" y2="34" stroke="#1e293b" stroke-width="1"/>
   <circle cx="24" cy="18" r="5" fill="#ef4444" fill-opacity="0.8"/>
   <circle cx="42" cy="18" r="5" fill="#f59e0b" fill-opacity="0.8"/>
   <circle cx="60" cy="18" r="5" fill="#22c55e" fill-opacity="0.85"/>
-  <text x="84" y="22" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">dev-profectus@sec: ~ — zsh</text>
+  <text x="84" y="22" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">dev-profectus://security-profile</text>
 
-  <!-- Animated circuit traces on right -->
-  <path d="M 550 78 L 635 78 L 660 103 L 718 103" fill="none" stroke="#1e3a5f" stroke-width="1.5"/>
-  <path class="flow1" d="M 550 78 L 635 78 L 660 103 L 718 103" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+  <!-- Animated circuit traces on right (well clear of text) -->
+  <path d="M 605 84 L 665 84 L 690 108 L 733 108" fill="none" stroke="#1e3a5f" stroke-width="1.5"/>
+  <path class="flow1" d="M 605 84 L 665 84 L 690 108 L 733 108" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
 
-  <path d="M 615 156 L 662 156 L 676 132 L 718 132" fill="none" stroke="#134e4a" stroke-width="1.5"/>
-  <path class="flow2" d="M 615 156 L 662 156 L 676 132 L 718 132" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 648 164 L 688 164 L 708 140 L 733 140" fill="none" stroke="#134e4a" stroke-width="1.5"/>
+  <path class="flow2" d="M 648 164 L 688 164 L 708 140 L 733 140" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round"/>
 
-  <path d="M 812 118 L 866 118" fill="none" stroke="#1e3a5f" stroke-width="1.5"/>
-  <circle cx="550" cy="78" r="3" fill="#38bdf8"/>
-  <circle cx="615" cy="156" r="3" fill="#10b981"/>
-  <circle cx="866" cy="118" r="3" fill="#38bdf8"/>
+  <path d="M 827 124 L 872 124" fill="none" stroke="#1e3a5f" stroke-width="1.5"/>
+  <circle cx="605" cy="84" r="3" fill="#38bdf8"/>
+  <circle cx="648" cy="164" r="3" fill="#10b981"/>
+  <circle cx="872" cy="124" r="3" fill="#38bdf8"/>
 
   <!-- Pulsing cyber shield node -->
-  <circle class="ring1" cx="765" cy="118" r="36" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
-  <circle class="ring2" cx="765" cy="118" r="36" fill="none" stroke="#10b981" stroke-width="1.2"/>
-  <circle cx="765" cy="118" r="42" fill="#0b1526" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.5"/>
-  <path d="M 765 92 L 787 101 L 787 118 C 787 132 777 142 765 147 C 753 142 743 132 743 118 L 743 101 Z" fill="#0f2537" stroke="#38bdf8" stroke-width="2"/>
-  <path d="M 756 118 L 763 125 L 776 111" fill="none" stroke="#10b981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="ring1" cx="780" cy="124" r="36" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <circle class="ring2" cx="780" cy="124" r="36" fill="none" stroke="#10b981" stroke-width="1.2"/>
+  <circle cx="780" cy="124" r="42" fill="#0b1526" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.5"/>
+  <path d="M 780 98 L 802 107 L 802 124 C 802 138 792 148 780 153 C 768 148 758 138 758 124 L 758 107 Z" fill="#0f2537" stroke="#38bdf8" stroke-width="2"/>
+  <path d="M 771 124 L 778 131 L 791 117" fill="none" stroke="#10b981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 
   <!-- Main identity text -->
-  <text x="42" y="76" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">$ whoami</text>
-  <text x="42" y="128" fill="url(#titleGrad)" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.5">dev-profectus</text>
-  <rect class="blink" x="356" y="96" width="12" height="34" rx="2" fill="#38bdf8"/>
+  <text x="42" y="108" fill="url(#titleGrad)" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="46" font-weight="800" letter-spacing="-0.5">dev-profectus</text>
+  <rect class="blink" x="366" y="75" width="12" height="35" rx="2" fill="#38bdf8"/>
 
-  <text x="42" y="160" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15.5">Software Engineering · Self-Hosted Infrastructure · DevSecOps &amp; Cybersecurity</text>
+  <text x="42" y="144" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14.5">Software Engineering · Self-Hosted Infrastructure · DevSecOps &amp; Cybersecurity</text>
 
-  <!-- Hardened status pill -->
-  <rect x="42" y="176" width="292" height="26" rx="13" fill="#0d1f22" stroke="#10b981" stroke-opacity="0.45" stroke-width="1"/>
-  <circle class="pulse" cx="58" cy="189" r="4.5" fill="#22c55e"/>
-  <text x="72" y="193" fill="#a7f3d0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">ZERO-TRUST · 6 REPOS v1.0 · VERIFIED</text>
+  <!-- Evergreen hardened status pill -->
+  <rect x="42" y="166" width="298" height="28" rx="14" fill="#0d1f22" stroke="#10b981" stroke-opacity="0.45" stroke-width="1"/>
+  <circle class="pulse" cx="58" cy="180" r="4.5" fill="#22c55e"/>
+  <text x="72" y="184" fill="#a7f3d0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">ZERO-TRUST · OPEN SOURCE · VERIFIED</text>
 </svg>
