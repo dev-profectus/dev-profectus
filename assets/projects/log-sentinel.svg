@@ -7,6 +7,6 @@
   <text x="190" y="26" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">Deterministic Mini-SIEM — parses SSH/sudo, UFW, Caddy &amp; AdGuard to MITRE ATT&amp;CK / NIS2</text>
   <text x="62" y="44" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">FastAPI · CLI · LS001–LS006 · Sliding Windows · CIDR Allowlists · Prometheus · Ollama</text>
   <rect x="812" y="19" width="52" height="20" rx="10" fill="#210d13" stroke="#ef4444" stroke-opacity="0.45"/>
-  <text x="838" y="32.5" text-anchor="middle" fill="#fecaca" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">v1.0.0</text>
+  <text x="838" y="32.5" text-anchor="middle" fill="#fecaca" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">v1.1.0</text>
   <text x="880" y="33" text-anchor="end" fill="#64748b" font-family="system-ui, sans-serif" font-size="13">↗</text>
 </svg>
