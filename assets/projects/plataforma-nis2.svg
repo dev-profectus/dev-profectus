@@ -1,7 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 48" width="100%" role="img" aria-label="plataforma-nis2 (Private)">
   <rect x="1" y="1" width="898" height="46" rx="12" fill="#0a0f18" stroke="#1e293b" stroke-width="1.2"/>
-  <rect x="25" y="21" width="12" height="9" rx="2" fill="none" stroke="#64748b" stroke-width="1.4"/>
-  <path d="M 28 21 L 28 18 C 28 16 34 16 34 18 L 34 21" fill="none" stroke="#64748b" stroke-width="1.4"/>
+  <g transform="translate(0, -5)">
+    <rect x="14" y="12" width="34" height="34" rx="9" fill="#131b29" stroke="#475569" stroke-opacity="0.55" stroke-width="1.2"/>
+    <path d="M 31 20 L 38.5 23 L 38.5 29.2 C 38.5 34 35.5 37 31 38.8 C 26.5 37 23.5 34 23.5 29.2 L 23.5 23 Z" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+    <path d="M 28 29.2 L 30.2 31.4 L 34.5 27" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
   <text x="62" y="28" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700">plataforma-nis2</text>
   <text x="190" y="28" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">EU NIS2 Compliance &amp; Risk Platform — maturity assessments, risk matrix &amp; RAG Copilot</text>
   <rect x="812" y="14" width="68" height="20" rx="10" fill="#131b29" stroke="#334155"/>
