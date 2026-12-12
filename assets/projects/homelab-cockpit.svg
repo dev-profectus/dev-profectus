@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 58" width="100%" role="img" aria-label="homelab-cockpit">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 58" width="100%" role="img" aria-label="homelab-cockpit — security-first observability panel">
   <rect x="1" y="1" width="898" height="56" rx="12" fill="#0b101b" stroke="#1e293b" stroke-width="1.2"/>
   <rect x="14" y="12" width="34" height="34" rx="9" fill="#0d233a" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.2"/>
   <path d="M 25.5 24.5 L 21 29 L 25.5 33.5 M 36.5 24.5 L 41 29 L 36.5 33.5 M 32.8 22 L 29.2 36" fill="none" stroke="#7dd3fc" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
