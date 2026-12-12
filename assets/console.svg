@@ -131,7 +131,7 @@
     </g>
     <g class="t6">
       <text class="m" x="18" y="196" fill="#fbbf24" font-weight="600">bitcoin:</text>
-      <text class="m" x="130" y="196" fill="#cbd5e1">[Mempool Telemetry, Native SegWit, Read-Only]</text>
+      <text class="m" x="130" y="196" fill="#cbd5e1">[Mempool Telemetry, Native SegWit, Taproot, Read-Only]</text>
     </g>
 
     <!-- PROMPT 2 + COMMAND 2 (real git SSH commit verification) -->
