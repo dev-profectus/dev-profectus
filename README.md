@@ -20,7 +20,7 @@
   <a href="https://github.com/dev-profectus/btc-fee-light"><img src="./assets/projects/btc-fee-light.svg" alt="btc-fee-light v1.5.0 — read-only Bitcoin fee monitor with SVG status badge and fee history" width="100%" /></a><br />
   <img src="./assets/projects/plataforma-nis2.svg" alt="plataforma-nis2 — NIS2 compliance platform (private)" width="100%" /><br />
   <img src="./assets/projects/crypto-treasury.svg" alt="crypto-treasury v1.4.0 — self-hosted crypto treasury (private)" width="100%" /><br />
-  <img src="./assets/projects/verochat.svg" alt="verochat v0.1 — post-quantum end-to-end encrypted messenger (private)" width="100%" />
+  <img src="./assets/projects/verochat.svg" alt="verochat v0.2.7 — post-quantum end-to-end encrypted messenger (private)" width="100%" />
 </p>
 
 <p align="center">
