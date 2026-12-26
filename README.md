@@ -13,7 +13,7 @@
 <p align="center">
   <img src="./assets/projects/header.svg" alt="Projects" width="100%" /><br />
   <a href="https://github.com/dev-profectus/bastion-os"><img src="./assets/projects/bastion-os.svg" alt="bastion-os v1.8.0 — sovereign personal cloud and local AI with Prometheus metrics" width="100%" /></a><br />
-  <a href="https://github.com/dev-profectus/homelab"><img src="./assets/projects/homelab.svg" alt="homelab v1.6.1 — 24/7 Ubuntu homelab and Ansible IaC synced to CG001-CG034" width="100%" /></a><br />
+  <a href="https://github.com/dev-profectus/homelab"><img src="./assets/projects/homelab.svg" alt="homelab v1.7.0 — 24/7 Ubuntu homelab and Ansible IaC synced to CG001-CG035" width="100%" /></a><br />
   <a href="https://github.com/dev-profectus/homelab-cockpit"><img src="./assets/projects/homelab-cockpit.svg" alt="homelab-cockpit v1.7.0 — security-first observability panel with sorting, Copy MD, compact view and shortcuts help" width="100%" /></a><br />
   <a href="https://github.com/dev-profectus/compose-guard"><img src="./assets/projects/compose-guard.svg" alt="compose-guard v1.7.0 — Docker Compose security linter with 35 rules, HTML report and --summary" width="100%" /></a><br />
   <a href="https://github.com/dev-profectus/log-sentinel"><img src="./assets/projects/log-sentinel.svg" alt="log-sentinel v1.7.0 — deterministic mini-SIEM with 16 MITRE ATT&amp;CK / NIS2 rules, HTML report and per-rule metrics" width="100%" /></a><br />
