@@ -20,7 +20,7 @@
   <a href="https://github.com/dev-profectus/btc-fee-light"><img src="./assets/projects/btc-fee-light.svg" alt="btc-fee-light v1.8.0 — zero-jargon Bitcoin fee monitor with a EUR/USD/sats traffic light, estimates and alerts" width="100%" /></a><br />
   <img src="./assets/projects/plataforma-nis2.svg" alt="plataforma-nis2 — EU NIS2 compliance and risk platform with maturity assessments, risk matrix and RAG copilot (private)" width="100%" /><br />
   <img src="./assets/projects/crypto-treasury.svg" alt="crypto-treasury v1.6.1 — self-hosted crypto treasury with DCA forge, FIFO tax simulator and fee estimates (private)" width="100%" /><br />
-  <img src="./assets/projects/verochat.svg" alt="verochat v0.6.0 — post-quantum end-to-end encrypted messenger with zero-metadata queues, Tor and offline BLE (private)" width="100%" /><br />
+  <img src="./assets/projects/verochat.svg" alt="verochat v0.6.0 — post-quantum end-to-end encrypted messenger with single-use queues, Tor and offline BLE (private)" width="100%" /><br />
   <img src="./assets/projects/verocall.svg" alt="verocall v0.1.0 — post-quantum end-to-end encrypted voice calls with ephemeral keys (private)" width="100%" />
 </p>
 
