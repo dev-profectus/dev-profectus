@@ -2,7 +2,9 @@
   <rect x="1" y="1" width="898" height="46" rx="12" fill="#0a0f18" stroke="#1e293b" stroke-width="1.2"/>
   <g transform="translate(0, -5)">
     <rect x="14" y="12" width="34" height="34" rx="9" fill="#131b29" stroke="#475569" stroke-opacity="0.55" stroke-width="1.2"/>
-    <path d="M 25 21 L 28.5 21 L 30.3 25.8 L 28 27.3 C 29.4 30.3 31.7 32.6 34.7 34 L 36.2 31.7 L 41 33.5 L 41 37 C 41 38 40.2 38.6 39.2 38.5 C 30.4 37.9 23.9 31.4 23.5 22.8 C 23.5 21.8 24.1 21 25 21 Z" transform="translate(-1.2, -0.7)" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="24" y="28" width="14" height="11" rx="2.5" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+    <path d="M 27 28 L 27 24.5 C 27 19.5 35 19.5 35 24.5 L 35 28" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 31 32 L 31 35" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round"/>
   </g>
   <text x="62" y="28" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700">verocall</text>
   <text x="190" y="28" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">PQ-E2EE ephemeral voice calls · Rust · Flutter · ML-KEM-768 · Opus CBR</text>
