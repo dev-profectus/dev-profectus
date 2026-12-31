@@ -111,7 +111,7 @@
     <!-- REAL YAML OUTPUT (color-matched to Taskbar domains) -->
     <g class="t1">
       <text class="m" x="18" y="96" fill="#38bdf8" font-weight="600">languages:</text>
-      <text class="m" x="130" y="96" fill="#cbd5e1">[Python, Rust, TypeScript, Dart]</text>
+      <text class="m" x="130" y="96" fill="#cbd5e1">[Python, Rust, TypeScript, Dart, C]</text>
     </g>
     <g class="t2">
       <text class="m" x="18" y="116" fill="#38bdf8" font-weight="600">frameworks:</text>
