@@ -12,7 +12,7 @@
 
 <p align="center">
   <img src="./assets/projects/header.svg" alt="Projects" width="100%" /><br />
-  <a href="https://github.com/dev-profectus/bastion-os"><img src="./assets/projects/bastion-os.svg" alt="bastion-os v1.12.0 — sovereign personal cloud and local AI with a password vault, folder sync and verified backups" width="100%" /></a><br />
+  <a href="https://github.com/dev-profectus/bastion-os"><img src="./assets/projects/bastion-os.svg" alt="bastion-os v1.13.0 — sovereign personal cloud and local AI with a password vault, folder sync and verified backups" width="100%" /></a><br />
   <a href="https://github.com/dev-profectus/homelab"><img src="./assets/projects/homelab.svg" alt="homelab v1.7.2 — 24/7 Ubuntu homelab and Ansible IaC synced to CG001-CG037" width="100%" /></a><br />
   <a href="https://github.com/dev-profectus/homelab-cockpit"><img src="./assets/projects/homelab-cockpit.svg" alt="homelab-cockpit v1.8.0 — security-first observability panel with CPU, RAM and disk trends, Mini-SOC alerts and Markdown copy" width="100%" /></a><br />
   <a href="https://github.com/dev-profectus/compose-guard"><img src="./assets/projects/compose-guard.svg" alt="compose-guard v1.10.0 — Docker Compose security linter with 37 rules, --fix, HTML report and --summary" width="100%" /></a><br />
