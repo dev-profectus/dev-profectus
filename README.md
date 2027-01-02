@@ -22,7 +22,7 @@
   <img src="./assets/projects/plataforma-nis2.svg" alt="plataforma-nis2 — EU NIS2 compliance and risk platform with maturity assessments, risk matrix and RAG copilot (private)" width="100%" /><br />
   <img src="./assets/projects/crypto-treasury.svg" alt="crypto-treasury v1.8.0 — self-hosted crypto treasury with DCA forge, what-if FIFO tax simulator and 365-day exemption radar (private)" width="100%" /><br />
   <img src="./assets/projects/verochat.svg" alt="verochat v0.6.0 — post-quantum end-to-end encrypted messenger with single-use queues, Tor and offline BLE (private)" width="100%" /><br />
-  <img src="./assets/projects/verocall.svg" alt="verocall v0.7.0 — post-quantum end-to-end encrypted voice calls with ephemeral keys (private)" width="100%" />
+  <img src="./assets/projects/verocall.svg" alt="verocall v0.8.0 — post-quantum end-to-end encrypted voice calls with ephemeral keys (private)" width="100%" />
 </p>
 
 <p align="center">
